@@ -16,7 +16,7 @@ import type { ApiResponse } from '../types/index.js'
  * @param {number} [statusCode=HTTP_STATUS.OK] - HTTP status code (default: 200)
  * @returns {Response} JSON response with success format
  */
-export const sendSuccess = <T>(ctx: Context, data: T, statusCode = HTTP_STATUS.OK) => {
+export const sendSuccess = <T>(ctx: Context, data: T, statusCode = HTTP_STATUS.OK): Response => {
   return ctx.json<ApiResponse<T>>(
     {
       success: true,
