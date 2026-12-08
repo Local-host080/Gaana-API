@@ -1,6 +1,12 @@
+
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "rewrites": [{ "source": "(.*)", "destination": "/api" }],
+  "rewrites": [
+    {
+      "source": "(.*)",
+      "destination": "/api"
+    }
+  ],
   "regions": ["bom1"],
   "outputDirectory": "dist",
   "headers": [
@@ -17,7 +23,7 @@
         },
         {
           "key": "Access-Control-Allow-Methods",
-          "value": "GET, OPTIONS"
+          "value": "GET, POST, OPTIONS"
         },
         {
           "key": "Cache-Control",
